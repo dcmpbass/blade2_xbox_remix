@@ -5,10 +5,12 @@
   "project": "blade2_xbox_remix",
   "status": "exploring",
   "approach": "Recover readable source and compare compiled functions against the original program.",
-  "notes": "Snapshot 2026-12-14: 509/2,397 rows marked matched; 20,430/865,691 recorded bytes (2.36%). Raw board records include libraries, imports and funclets; not whole-binary completion. No fresh compile, full build or gameplay verification. Documentation-only staging; public source or a release is needed for listing.",
+  "notes": "Snapshot 2026-12-14: 509/2,397 rows marked matched; 20,430/865,691 recorded bytes (2.36%). Raw board records include libraries, imports and funclets; not whole-binary completion. No fresh compile, full build or gameplay verification. Public source or a release is still needed for listing.",
   "$schema": "https://recomp.fyi/schema/v1.json",
   "original": {
     "serial": "41560005",
     "sha1": "1f626778c753cee0db9cca92e7b85e2e53a5a5d4"
-  }
+  },
+  "x-publication-approved": true,
+  "x-disposition": "published"
 }
