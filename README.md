@@ -2,7 +2,7 @@
 
 Matching-decompilation research for Xbox. Maintained by dcmpbass.
 
-Snapshot 2026-12-14: **509 / 2,397 function rows marked matched; 20,430 / 865,691 recorded bytes (2.36%)**. See [PROGRESS.md](PROGRESS.md).
+Snapshot 2026-12-19: **525 / 2,397 function rows marked matched; 23,420 / 865,691 recorded bytes (2.71%)**. See [PROGRESS.md](PROGRESS.md).
 
 Counts are stored function rows and sums of size, including libraries, imported records, duplicates and parent/funclet records where present. They are not whole-binary completion. No fresh compile, complete build or gameplay verification was performed.
 
